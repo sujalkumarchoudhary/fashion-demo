@@ -7,7 +7,7 @@ This repository contains a demo website showcasing how Takhos builds and deliver
 - Serve as a reference implementation for a fashion-themed company site.
 
 ## About Takhos
-Takhos provides end-to-end services for company websites, including strategy, design, development, and deployment. Learn more at `takhos.com`.
+Takhos provides end-to-end services for company websites, including strategy, design, development, and deployment. Learn more at `https://www.takhos.com/`.
 
 ## Demo Notice
 This is a **demo website** created for showcase purposes only. Content, imagery, and branding are illustrative and not for commercial use.
