@@ -1,7 +1,7 @@
 # Takhos Fashion Demo
 
 This repository contains a demo website showcasing how Takhos builds and delivers services for company websites.
-
+# Live Preview: [fashion-demo](https://fashion-demo.takhos.com)
 ## Purpose
 - Demonstrate the visual design and user experience Takhos provides for modern company websites.
 - Serve as a reference implementation for a fashion-themed company site.
